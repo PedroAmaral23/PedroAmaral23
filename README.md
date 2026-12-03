@@ -48,9 +48,21 @@ An automation project designed to generate structured release notes from GitHub 
 
 **Technologies:** JavaScript, Node.js, GitHub Actions and external APIs.
 
-### [Developer Portfolio](https://portifolio-pedro-amaral.vercel.app/)
+### [FlowDesk](https://github.com/PedroAmaral23/flowdesk)
 
-My professional portfolio showcasing my experience, technical skills and projects.
+An interactive project and task management dashboard with project progress indicators, status charts, task management, search and filtering, and persistent light/dark themes. The current prototype runs in the browser; a full-stack version is in development.
+
+**Current technologies:** HTML, CSS, JavaScript and SVG.
+
+**Planned stack:** Angular, TypeScript, C#, ASP.NET Core and PostgreSQL.
+
+### [Developer Portfolio](https://github.com/PedroAmaral23/portfolio)
+
+My bilingual professional portfolio featuring my experience, technical skills and projects, with responsive navigation, light/dark themes and downloadable résumé.
+
+**Technologies:** HTML, CSS, JavaScript and Vercel.
+
+**[Live website](https://portifolio-pedro-amaral.vercel.app/)**
 
 ## Areas of interest
 
